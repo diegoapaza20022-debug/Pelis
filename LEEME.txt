@@ -1,0 +1,53 @@
+MI UNIVERSO — PAQUETE LISTO PARA GITHUB PAGES Y PWABUILDER
+===========================================================
+
+ESTRUCTURA
+Todos los archivos de la web están directamente en la raíz del repositorio.
+No subas la carpeta contenedora: sube el CONTENIDO de este ZIP.
+
+PUBLICAR DESDE TU ANDROID
+1. Descarga y descomprime MI_UNIVERSO_LISTO_PARA_GITHUB.zip.
+2. En Chrome abre https://github.com e inicia sesión.
+3. Crea un repositorio nuevo llamado: mi-universo
+   Puedes dejarlo público. No marques README, licencia ni .gitignore al crearlo.
+4. En el repositorio pulsa Add file > Upload files.
+5. Selecciona y sube TODOS los archivos y carpetas que están dentro de la carpeta
+   descomprimida: index.html, style.css, app.js, manifest.json,
+   service-worker.js, .nojekyll, icons/ y LEEME.txt.
+   Importante: index.html debe quedar en la raíz del repositorio.
+6. Pulsa Commit changes.
+7. En Settings > Pages, en Build and deployment elige:
+   Deploy from a branch / Branch: main / Folder: /(root) y Save.
+8. Espera a que GitHub Pages publique el sitio. La dirección será:
+   https://TU-USUARIO.github.io/mi-universo/
+   Sustituye TU-USUARIO por tu nombre de usuario real de GitHub.
+9. Abre esa dirección en Chrome Android y comprueba que MI UNIVERSO carga.
+10. Abre https://www.pwabuilder.com/ y pega la dirección HTTPS publicada.
+11. Espera el análisis. Si PWABuilder detecta errores, no generes todavía el paquete:
+    revisa el informe. Si todo está correcto, elige Package for stores > Android
+    y sigue el proceso de generación del paquete.
+12. Descarga el paquete Android que PWABuilder genere. Si ofrece APK firmado,
+    guarda la clave de firma y su contraseña en un lugar seguro.
+
+IMPORTANTE SOBRE EL APK
+PWABuilder crea un contenedor Android tipo Trusted Web Activity (TWA) que abre
+la versión HTTPS de esta aplicación. No convierte el JavaScript en una app nativa.
+La app necesita conexión para la primera carga; después, la interfaz puede usar
+la caché offline. Los videos que agregues se guardan localmente en el navegador/
+almacenamiento de la aplicación de ese dispositivo.
+
+LIMITACIONES DE ESTA VERSIÓN WEB
+- El reproductor y las funciones del navegador dependen del soporte de Android.
+- Las notificaciones con la aplicación cerrada, reproducción de fondo garantizada,
+  controles multimedia nativos y Chromecast no están implementados como funciones
+  nativas en esta entrega.
+- No borres los datos de MI UNIVERSO si quieres conservar videos y biblioteca.
+- Mantén copias originales de tus videos.
+
+PRUEBA RECOMENDADA
+Antes de instalar el APK, abre el enlace de GitHub Pages en Chrome Android,
+agrega un título de prueba y confirma que se puede volver a abrir. Comprueba
+también que el navegador no muestre errores al cargar los archivos.
+
+Este ZIP prepara los archivos web para publicación. El APK se genera en PWABuilder
+después de publicar el sitio; no viene dentro de este ZIP.

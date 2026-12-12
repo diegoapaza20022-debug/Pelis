@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#090b10">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="description" content="Tu biblioteca personal de películas y series.">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <title>MI UNIVERSO</title>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#" data-view="inicio"><span class="brand-mark">✦</span><span>MI <b>UNIVERSO</b><small>TU CINE. TUS REGLAS.</small></span></a>
+    <div class="side-label">BIBLIOTECA</div>
+    <nav class="side-nav">
+      <button class="nav-link active" data-view="inicio"><span>⌂</span> Inicio</button>
+      <button class="nav-link" data-view="universos"><span>◈</span> Mis universos</button>
+      <button class="nav-link" data-view="peliculas"><span>▣</span> Películas</button>
+      <button class="nav-link" data-view="series"><span>▤</span> Series</button>
+      <button class="nav-link" data-view="agenda"><span>◷</span> Mi agenda</button>
+      <button class="nav-link" data-view="listas"><span>♡</span> Mis listas</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="offline-pill"><i></i> Biblioteca local</div>
+      <button class="nav-link" data-view="ajustes"><span>⚙</span> Ajustes</button>
+    </div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div class="mobile-brand">✦ MI UNIVERSO</div>
+      <div class="crumb" id="crumb">TU ESPACIO PERSONAL</div>
+      <div class="top-actions">
+        <label class="search"><span>⌕</span><input id="searchInput" placeholder="Buscar en mi biblioteca…" autocomplete="off"></label>
+        <button class="icon-btn" id="quickAdd" title="Agregar contenido">＋</button>
+      </div>
+    </header>
+    <section id="view" class="view"></section>
+  </main>
+</div>
+
+<nav class="mobile-nav">
+  <button class="active" data-view="inicio"><span>⌂</span>Inicio</button>
+  <button data-view="universos"><span>◈</span>Universos</button>
+  <button data-view="peliculas"><span>▣</span>Películas</button>
+  <button data-view="series"><span>▤</span>Series</button>
+  <button data-view="agenda"><span>◷</span>Agenda</button>
+</nav>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <section class="modal" role="dialog" aria-modal="true">
+    <header><div><div class="eyebrow" id="modalEyebrow">MI BIBLIOTECA</div><h2 id="modalTitle">Agregar contenido</h2></div><button class="icon-btn close-modal" aria-label="Cerrar">×</button></header>
+    <div id="modalBody"></div>
+  </section>
+</div>
+
+<div class="player" id="player">
+  <div class="player-top"><button class="icon-btn" id="closePlayer">←</button><div><b id="playerTitle">Reproduciendo</b><small id="playerSubtitle">Tu biblioteca</small></div><button class="icon-btn" id="pipBtn" title="Picture in Picture">▣</button></div>
+  <video id="video" controls playsinline></video>
+  <div class="player-note">El progreso se guarda automáticamente en este dispositivo.</div>
+</div>
+<input type="file" id="hiddenFile" accept="video/*" hidden>
+<input type="file" id="imageFile" accept="image/*" hidden>
+<input type="file" id="soundFile" accept="audio/*" hidden>
+<script src="app.js"></script>
+</body>
+</html>
